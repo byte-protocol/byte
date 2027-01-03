@@ -1,0 +1,48 @@
+{
+  "time": "2026-12-10T05:34:15+0100",
+  "manufacturer": "HMD Global",
+  "model": "Phone D",
+  "device": "APO_sprout",
+  "android": "14",
+  "sdk": 34,
+  "security_patch": "2024-12-01",
+  "features": {
+    "hardware_keystore": 41,
+    "strongbox_keystore": -1,
+    "limited_use_key": false,
+    "single_use_key": false
+  },
+  "attempts": [
+    {
+      "location": "TEE",
+      "generated": true,
+      "keyinfo_security_level": "TEE",
+      "keyinfo_remaining_uses": 1,
+      "chain_length": 4,
+      "chain": [
+        "CN=Android Keystore Key",
+        "2.5.4.5=#13203463393131626332323530656139316231323635393066353036303930303939,2.5.4.12=#0c03544545",
+        "2.5.4.5=#13203231636266376631646563356536373666623135613930393732623837646335,2.5.4.12=#0c03544545",
+        "2.5.4.5=#131066393230303965383533623662303435"
+      ],
+      "chain_signatures_ok": true,
+      "root_pubkey_sha256": "feb2ea7551ee316ed4bb443c8293b884dbfdea40b603ee3e4f4a897e4580fbae",
+      "attest_version": 3,
+      "attest_security_level": 1,
+      "attest_security_level_name": "TEE",
+      "keymint_version": 41,
+      "keymint_security_level_name": "TEE",
+      "usage_limit_software": null,
+      "usage_limit_hardware_value": null,
+      "usage_limit_hardware": false,
+      "bootloader_locked": true,
+      "boot_state": "Verified",
+      "app_id_in_attestation": true,
+      "first_signature": "ok",
+      "second_signature": "refused: android.security.keystore.KeyPermanentlyInvalidatedException: Key permanently invalidated",
+      "second_signature_fails": true
+    }
+  ],
+  "level": "yellow",
+  "reason": "The second signature fails, but only Android software enforces the limit, not the chip: online mode only."
+}
