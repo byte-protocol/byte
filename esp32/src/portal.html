@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>BYTE device</title>
+<style>
+:root{--bg:#0b0f17;--fg:#eef1f6;--mut:#9aa3b2;--ok:#5be39a;--warn:#ffcf5a;--bad:#ff7a7a;--acc:#7db2ff}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.4 -apple-system,Segoe UI,Roboto,sans-serif}
+body{min-height:100vh;background:radial-gradient(1200px 600px at 20% -10%,#1d2a4a 0%,transparent 60%),radial-gradient(900px 500px at 110% 20%,#2a1d4a 0%,transparent 55%),var(--bg);padding:14px 12px 40px}
+h1{font-size:22px;margin:6px 0 0}h2{font-size:15px;margin:0 0 10px;color:var(--mut);font-weight:600;letter-spacing:.3px}
+.sub{color:var(--mut);font-size:13px;margin:2px 0 14px}
+.card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:16px;margin:0 0 12px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px solid rgba(255,255,255,.07)}
+.row:first-of-type{border-top:0}.row .l{min-width:0}.row .t{font-weight:600}.row .d{color:var(--mut);font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pill{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;background:rgba(255,255,255,.1);color:var(--mut)}
+.pill.ok{background:rgba(91,227,154,.15);color:var(--ok)}.pill.warn{background:rgba(255,207,90,.15);color:var(--warn)}.pill.bad{background:rgba(255,122,122,.15);color:var(--bad)}
+.sw{position:relative;width:52px;height:30px;border-radius:999px;background:rgba(255,255,255,.14);border:0;flex:none;transition:.2s}
+.sw:after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:#fff;transition:.2s}
+.sw.on{background:var(--ok)}.sw.on:after{left:25px}.sw:disabled{opacity:.4}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.1);color:var(--fg);border-radius:999px;padding:10px 16px;font-size:15px;font-weight:600;cursor:pointer}
+.btn.p{background:var(--acc);color:#061022;border-color:transparent}.btn.danger{color:var(--bad)}.btn.full{width:100%}.btn:disabled{opacity:.45}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.chip{border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.08);color:var(--fg);border-radius:999px;padding:8px 13px;font-size:14px;cursor:pointer}
+.chip.sel{background:var(--acc);color:#061022;border-color:transparent}.chip .s{color:inherit;opacity:.7;font-size:12px;margin-left:6px}
+input[type=text],input[type=password]{width:100%;border:1px solid rgba(255,255,255,.16);background:rgba(0,0,0,.25);color:var(--fg);border-radius:14px;padding:12px 14px;font-size:16px;margin:6px 0}
+.lock{display:flex;gap:10px;align-items:center;background:rgba(255,207,90,.12);border:1px solid rgba(255,207,90,.3);border-radius:18px;padding:12px 14px;margin:0 0 12px;font-size:14px}
+.ok-note{color:var(--ok);font-size:13px;min-height:18px;margin-top:6px}
+.net{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 4px;border-top:1px solid rgba(255,255,255,.07);cursor:pointer}
+.net:first-child{border-top:0}.bar{width:38px;height:6px;border-radius:3px;background:rgba(255,255,255,.12);overflow:hidden;flex:none}.bar i{display:block;height:100%;background:var(--acc)}
+.foot{color:var(--mut);font-size:12px;text-align:center;margin-top:14px;line-height:1.5}
+.hid{display:none}
+</style></head><body>
+<h1 id="name">BYTE device</h1>
+<div class="sub"><span id="ver"></span> · <span id="idl"></span></div>
+<div id="lock" class="lock hid">🔒 <span>Settings are locked. Press the <b>BOOT</b> button on the device (or power it on again) to change anything for 15 minutes.</span></div>
+
+<div class="card"><h2>Wi-Fi</h2>
+ <div class="row"><div class="l"><div class="t" id="staT">Not connected</div><div class="d" id="staD"></div></div><span class="pill" id="staP">off</span></div>
+ <div style="display:flex;gap:8px;margin-top:8px"><button class="btn" id="scanB">Scan networks</button><button class="btn" id="forgetB">Forget</button></div>
+ <div id="nets"></div>
+ <div id="joinBox" class="hid"><div class="d" id="joinT" style="margin-top:8px"></div><input type="password" id="pw" placeholder="Wi-Fi password"><button class="btn p full" id="joinB">Join</button></div>
+ <div class="ok-note" id="wifiN"></div>
+</div>
+
+<div class="card"><h2>BYTE</h2>
+ <div class="row"><div class="l"><div class="t">Pass data on and earn</div><div class="d" id="relayD">Off</div></div><button class="sw" id="relaySw"></button></div>
+ <div id="priceBox" class="hid"><div class="d" style="margin-top:4px">Your relay wage, in percent on top of 1 BYTE per byte</div><div class="chips" id="prices"></div><div class="d" id="priceT"></div></div>
+ <div class="row"><div class="l"><div class="t">Own hotspot</div><div class="d" id="apD"></div></div><button class="sw" id="apSw"></button></div>
+ <div class="chips" id="apMode"><button class="chip" data-open="1">Open</button><button class="chip" data-open="0">BYTE password</button></div>
+ <div class="row"><div class="l"><div class="t">Join Wi-Fi</div><div class="d">Use the network chosen above</div></div><button class="sw" id="staSw"></button></div>
+ <div class="row"><div class="l"><div class="t">Bluetooth</div><div class="d" id="bleD"></div></div><button class="sw" id="bleSw"></button></div>
+ <div class="row"><div class="l"><div class="t">Chip to chip (ESP-NOW)</div><div class="d" id="nowD"></div></div><button class="sw" id="nowSw"></button></div>
+ <div class="ok-note" id="byteN"></div>
+</div>
+
+<div class="card"><h2>Device name</h2>
+ <div class="chips" id="names"></div>
+ <input type="text" id="nameI" maxlength="24" placeholder="Own name (max 24)">
+ <button class="btn full" id="nameB">Save name</button>
+ <div class="ok-note" id="nameN"></div>
+</div>
+
+<div class="card"><h2>Status</h2>
+ <div id="status"></div>
+</div>
+
+<div class="card">
+ <div style="display:flex;gap:8px"><button class="btn full" id="restartB">Restart</button><button class="btn full danger" id="resetB">Factory reset</button></div>
+ <div class="ok-note" id="sysN"></div>
+</div>
+<div class="foot">This page is always at <b>http://<span id="ip">192.168.71.1</span>/</b> on the hotspot <b id="ssid"></b>.<br>If the hotspot is off and no Wi-Fi connects within 90 s, it comes back by itself. The BOOT button also turns it on.</div>
+
+<script>
+const $=id=>document.getElementById(id);let S=null,sel=null,scan=[];
+const PRICES=[["free","Free"],[0,"0 %"],[1,"1 %"],[2,"2 %"],[5,"5 %"],[10,"10 %"],[20,"20 %"],[50,"50 %"]];
+const NAMES=["Kitchen","Living room","Office","Workshop","Garage","Shop","Garden","Hallway"];
+async function api(p,o){try{const r=await fetch(p,o);return await r.json()}catch(e){return{ok:false,error:"no connection"}}}
+async function cmd(c,note){const r=await api("/api/cmd",{method:"POST",body:JSON.stringify(c)});if(note)note.textContent=r.ok?"Saved":("✗ "+(r.error||"failed"));if(note)note.style.color=r.ok?"":"var(--bad)";await load();return r}
+function sw(el,on,dis){el.classList.toggle("on",!!on);el.disabled=!!dis}
+function way(id){return (S&&S.ways||[]).find(w=>w.id===id)||{}}
+function pst(w){return w.status==="connected"?"ok":w.status==="on"?"warn":w.status==="off"?"":"bad"}
+function render(){if(!S)return;const L=!S.unlocked;$("lock").classList.toggle("hid",!L);
+ $("name").textContent=S.name||("BYTE "+S.id4);$("ver").textContent="BYTE "+S.version;$("idl").textContent="ID "+S.id4;$("ssid").textContent=S.ssid;$("ip").textContent=S.ap.ip||"192.168.71.1";
+ const st=way("wifi_sta");$("staT").textContent=S.sta.ssid?(st.status==="connected"?"Connected to "+S.sta.ssid:"Joining "+S.sta.ssid+"…"):"No network chosen";
+ $("staD").textContent=st.status==="connected"?("Address "+S.sta.ip):(st.allowed?"":"Join Wi-Fi is off");$("staP").textContent=st.status||"off";$("staP").className="pill "+pst(st);
+ $("forgetB").disabled=L||!S.sta.ssid;$("scanB").disabled=false;
+ sw($("relaySw"),S.relay.on,L);$("relayD").textContent=S.relay.on?("On · "+(S.relay.free?"free":"1 BYTE per byte + "+S.relay.markup+" %")):"Off";$("priceBox").classList.toggle("hid",!S.relay.on);
+ $("prices").innerHTML=PRICES.map(([v,t])=>`<button class="chip ${(v==="free"?S.relay.free:(!S.relay.free&&S.relay.markup===v))?"sel":""}" data-v="${v}" ${L?"disabled":""}>${t}</button>`).join("");
+ $("priceT").textContent=S.relay.free?"You pass data on for free.":`You get 1 BYTE for every byte that runs through you, plus ${S.relay.markup} % on top.`;
+ const ap=way("wifi_ap");sw($("apSw"),ap.allowed,L);$("apD").textContent=(ap.allowed?S.ssid+" · "+(S.ap.open?"open":"password "+S.ap.pass):"Off")+(S.ap.rescue?" · on by itself (no Wi-Fi reached)":"")+(ap.peers?" · "+ap.peers+" joined":"");
+ for(const b of $("apMode").children){b.classList.toggle("sel",(b.dataset.open==="1")===!!S.ap.open);b.disabled=L}
+ sw($("staSw"),st.allowed,L);const bl=way("ble");sw($("bleSw"),bl.allowed,L);$("bleD").textContent=bl.allowed?(bl.detail||"on"):"Off";
+ const nw=way("espnow");sw($("nowSw"),nw.allowed,L);$("nowD").textContent=nw.allowed?(nw.status==="connected"?nw.peers+" chips near":"on, no other chip near"):"Off";
+ $("names").innerHTML=NAMES.map(n=>`<button class="chip ${S.name===n?"sel":""}" data-n="${n}" ${L?"disabled":""}>${n}</button>`).join("");$("nameI").disabled=L;$("nameB").disabled=L;
+ const c=S.collector||{};const rows=[["Version","BYTE "+S.version],["Device id",S.id],["Hotspot",S.ssid+(S.ap.open?" (open)":" (password "+S.ap.pass+")")],["Uptime",fmt(S.uptime_s)],["Free memory",Math.round(S.free_heap/1024)+" KB"],["Display",S.display],["Receipts",c.configured?c.count+" of "+c.max+" · sum "+c.sum:"not set up (owner's cable)"],["DNS answers",S.dns_answered]];
+ $("status").innerHTML=rows.map(([k,v])=>`<div class="row"><div class="l"><div class="d">${k}</div></div><div class="t" style="text-align:right;word-break:break-all">${v}</div></div>`).join("")+(S.ways||[]).map(w=>`<div class="row"><div class="l"><div class="t">${w.id}</div><div class="d">${w.detail||""}</div></div><span class="pill ${pst(w)}">${w.status}</span></div>`).join("");
+ $("restartB").disabled=L;$("resetB").disabled=L}
+function fmt(s){s=s|0;const h=s/3600|0,m=(s%3600)/60|0;return h?h+" h "+m+" min":m+" min "+(s%60)+" s"}
+async function load(){const r=await api("/api/state");if(r.ok){S=r;render()}}
+$("scanB").onclick=async()=>{$("scanB").textContent="Scanning…";$("scanB").disabled=true;let r=await api("/api/scan");
+ for(let i=0;i<20&&r.ok&&r.scanning;i++){await new Promise(x=>setTimeout(x,1200));r=await api("/api/scan")}
+ $("scanB").textContent="Scan networks";$("scanB").disabled=false;
+ if(!r.ok){$("wifiN").textContent="✗ "+(r.error||"scan failed");return}$("wifiN").textContent="";scan=(r.networks||[]).sort((a,b)=>b.signal-a.signal);
+ $("nets").innerHTML=scan.map((n,i)=>`<div class="net" data-i="${i}"><div class="l"><div class="t">${n.ssid||"(hidden)"}${n.byte?' <span class="pill ok">BYTE node</span>':""}</div><div class="d">channel ${n.channel}${n.secure?" · password":" · open"}</div></div><div class="bar"><i style="width:${Math.max(10,Math.min(100,2*(n.signal+100)))}%"></i></div></div>`).join("")||'<div class="d">No networks seen</div>'};
+$("nets").onclick=e=>{const n=e.target.closest(".net");if(!n)return;sel=scan[+n.dataset.i];$("joinBox").classList.remove("hid");$("pw").value="";
+ const need=sel.secure&&!sel.byte;$("pw").classList.toggle("hid",!need);$("joinT").textContent=sel.byte?"BYTE node "+sel.ssid+": the password is known, just join.":(sel.secure?"Password for "+sel.ssid:"Open network "+sel.ssid);$("joinB").disabled=!S||!S.unlocked};
+$("joinB").onclick=()=>{if(!sel)return;const c=sel.byte?{cmd:"join",ssid:sel.ssid}:{cmd:"wifi_sta",ssid:sel.ssid,pass:$("pw").value};$("joinBox").classList.add("hid");cmd(c,$("wifiN"))};
+$("forgetB").onclick=()=>cmd({cmd:"wifi_sta",ssid:"",pass:""},$("wifiN"));
+$("relaySw").onclick=()=>cmd({cmd:"relay",on:!S.relay.on},$("byteN"));
+$("prices").onclick=e=>{const b=e.target.closest(".chip");if(!b)return;const v=b.dataset.v;cmd(v==="free"?{cmd:"relay",on:true,free:true}:{cmd:"relay",on:true,free:false,markup:+v},$("byteN"))};
+$("apSw").onclick=()=>cmd({cmd:"way",id:"wifi_ap",on:!way("wifi_ap").allowed},$("byteN"));
+$("apMode").onclick=e=>{const b=e.target.closest(".chip");if(b)cmd({cmd:"hotspot",open:b.dataset.open==="1"},$("byteN"))};
+$("staSw").onclick=()=>cmd({cmd:"way",id:"wifi_sta",on:!way("wifi_sta").allowed},$("byteN"));
+$("bleSw").onclick=()=>cmd({cmd:"way",id:"ble",on:!way("ble").allowed},$("byteN"));
+$("nowSw").onclick=()=>cmd({cmd:"way",id:"espnow",on:!way("espnow").allowed},$("byteN"));
+$("names").onclick=e=>{const b=e.target.closest(".chip");if(b)cmd({cmd:"name",name:b.dataset.n},$("nameN"))};
+$("nameB").onclick=()=>cmd({cmd:"name",name:$("nameI").value.trim()},$("nameN"));
+let arm=0;$("resetB").onclick=()=>{if(!arm){arm=1;$("resetB").textContent="Really reset? Tap again";$("sysN").textContent="Settings, Wi-Fi and name go back to factory. Stored receipts are kept.";setTimeout(()=>{arm=0;$("resetB").textContent="Factory reset";$("sysN").textContent=""},6000);return}arm=0;$("resetB").textContent="Factory reset";cmd({cmd:"factory_reset"},$("sysN"))};
+$("restartB").onclick=async()=>{$("sysN").textContent="Restarting… the hotspot comes back in a few seconds.";await cmd({cmd:"restart"});setTimeout(load,6000)};
+load();setInterval(load,5000);
+</script></body></html>

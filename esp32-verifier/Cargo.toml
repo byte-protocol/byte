@@ -1,0 +1,12 @@
+[package]
+name = "byte-esp32-verifier"
+version = "0.1.0"
+license = "MIT"
+edition = "2021"
+publish = false
+
+[dependencies]
+# Same core as in the firmware: the verifier creates real receipts signed by the (software) chip.
+byte_core = { path = ".." }
+serialport = { version = "4", default-features = false }
+serde_json = "1"

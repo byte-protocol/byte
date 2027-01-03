@@ -1,0 +1,32 @@
+[package]
+name = "byte-esp32-collector"
+version = "0.1.0"
+license = "MIT"
+edition = "2021"
+publish = false
+
+[[bin]]
+name = "byte-esp32-collector"
+harness = false
+
+[profile.release]
+opt-level = "s"
+
+[profile.dev]
+debug = true
+opt-level = "z"
+
+[dependencies]
+# Shared core: the same rules, types and checks as on phone and PC, no copy.
+byte_core = { path = ".." }
+esp-idf-svc = { version = "0.51", features = ["experimental"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+hex = "0.4"
+sha2 = "0.10"
+ssd1306 = "0.10"
+embedded-graphics = "0.8"
+u8g2-fonts = { version = "0.4", features = ["embedded_graphics_textstyle"] }
+
+[build-dependencies]
+embuild = "0.33"

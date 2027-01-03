@@ -1,0 +1,11 @@
+{
+  "abi": 1,
+  "name": "hello-api",
+  "title": "Hello API",
+  "version": "0.1.0",
+  "description": "A dynamic page with a form, a visit counter and a small JSON API. The smallest useful BYTE program.",
+  "wasm": "main.wasm",
+  "wants": {
+    "store": {"bytes": 65536}
+  }
+}

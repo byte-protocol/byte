@@ -1,0 +1,36 @@
+{
+  "abi": 1,
+  "name": "exchange-bot",
+  "title": "USDT to BYTE exchange",
+  "version": "0.1.0",
+  "description": "Watches an ERC-20 token (USDT, or a test token) for transfers to the merchant address and pays the buyer BYTE at a fixed rate. Buyers register their BYTE address and their chain address on the program's page.",
+  "wasm": "main.wasm",
+  "tick_seconds": 15,
+  "wants": {
+    "pay": {"per_day": 500000000, "per_call": 100000000},
+    "net": {"hosts": ["example.org"], "per_day": 52428800},
+    "store": {"bytes": 1048576}
+  },
+  "config": {
+    "rpc": "https://example.org/testchain-rpc",
+    "chain_id": 97097,
+    "token": "",
+    "merchant": "",
+    "decimals": 6,
+    "bytes_per_usdt": 1000000,
+    "confirmations": 1,
+    "max_blocks": 2000,
+    "start_block": "latest",
+    "test_mode": true
+  },
+  "config_schema": [
+    {"key": "rpc", "label": "Chain RPC address", "type": "text", "help": "JSON-RPC of the chain. Test chain now; for real USDT put the mainnet RPC here and add its host to the internet right."},
+    {"key": "chain_id", "label": "Chain id", "type": "number", "help": "97097 test chain, 97 BSC testnet, 11155111 Sepolia, 56 BSC, 1 Ethereum"},
+    {"key": "token", "label": "Token contract (0x…)", "type": "text", "help": "ERC-20 contract. Real USDT: 0x55d398326f99059fF775485246999027B3197955 on BSC, 0xdAC17F958D2ee523a2206206994597C13D831ec7 on Ethereum"},
+    {"key": "merchant", "label": "Merchant address (0x…)", "type": "text", "help": "Buyers send the token here"},
+    {"key": "decimals", "label": "Token decimals", "type": "number", "help": "6 for USDT"},
+    {"key": "bytes_per_usdt", "label": "BYTE per 1 token", "type": "number"},
+    {"key": "confirmations", "label": "Confirmations", "type": "number"},
+    {"key": "test_mode", "label": "Test mode (simulated transfers allowed)", "type": "bool"}
+  ]
+}
