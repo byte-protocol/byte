@@ -1,0 +1,3 @@
+sdkconfig.defaults text eol=lf
+*.bin binary
+

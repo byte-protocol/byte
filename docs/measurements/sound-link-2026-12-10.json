@@ -1,0 +1,118 @@
+{
+ "note": "in-memory loopback, no air path; airtime includes preamble, pauses and frame overhead",
+ "date": "2026-12-10",
+ "results": [
+  {
+   "payload": "receipt_no_chip_216B",
+   "bytes": 216,
+   "band": "u19",
+   "step": "robust",
+   "airtime_s": 34.1,
+   "receipts_per_min": 1.8,
+   "effective_bit_per_s": 50.7,
+   "decode": {
+    "clean": "5/5",
+    "snr_20dB": "5/5",
+    "snr_10dB": "5/5"
+   }
+  },
+  {
+   "payload": "receipt_no_chip_216B",
+   "bytes": 216,
+   "band": "u19",
+   "step": "fast",
+   "airtime_s": 23.6,
+   "receipts_per_min": 2.5,
+   "effective_bit_per_s": 73.2,
+   "decode": {
+    "clean": "5/5",
+    "snr_20dB": "5/5",
+    "snr_10dB": "5/5"
+   }
+  },
+  {
+   "payload": "receipt_no_chip_216B",
+   "bytes": 216,
+   "band": "u17",
+   "step": "robust",
+   "airtime_s": 34.1,
+   "receipts_per_min": 1.8,
+   "effective_bit_per_s": 50.7,
+   "decode": {
+    "clean": "5/5",
+    "snr_20dB": "5/5",
+    "snr_10dB": "5/5"
+   }
+  },
+  {
+   "payload": "receipt_no_chip_216B",
+   "bytes": 216,
+   "band": "low",
+   "step": "robust",
+   "airtime_s": 34.1,
+   "receipts_per_min": 1.8,
+   "effective_bit_per_s": 50.7,
+   "decode": {
+    "clean": "5/5",
+    "snr_20dB": "5/5",
+    "snr_10dB": "5/5"
+   }
+  },
+  {
+   "payload": "receipt_chip_344B",
+   "bytes": 344,
+   "band": "u19",
+   "step": "robust",
+   "airtime_s": 53.3,
+   "receipts_per_min": 1.1,
+   "effective_bit_per_s": 51.6,
+   "decode": {
+    "clean": "5/5",
+    "snr_20dB": "5/5",
+    "snr_10dB": "5/5"
+   }
+  },
+  {
+   "payload": "receipt_chip_344B",
+   "bytes": 344,
+   "band": "u19",
+   "step": "fast",
+   "airtime_s": 36.75,
+   "receipts_per_min": 1.6,
+   "effective_bit_per_s": 74.9,
+   "decode": {
+    "clean": "5/5",
+    "snr_20dB": "5/5",
+    "snr_10dB": "5/5"
+   }
+  },
+  {
+   "payload": "receipt_chip_344B",
+   "bytes": 344,
+   "band": "u17",
+   "step": "robust",
+   "airtime_s": 53.3,
+   "receipts_per_min": 1.1,
+   "effective_bit_per_s": 51.6,
+   "decode": {
+    "clean": "5/5",
+    "snr_20dB": "5/5",
+    "snr_10dB": "5/5"
+   }
+  },
+  {
+   "payload": "receipt_chip_344B",
+   "bytes": 344,
+   "band": "low",
+   "step": "robust",
+   "airtime_s": 53.3,
+   "receipts_per_min": 1.1,
+   "effective_bit_per_s": 51.6,
+   "decode": {
+    "clean": "5/5",
+    "snr_20dB": "5/5",
+    "snr_10dB": "5/5"
+   }
+  }
+ ]
+}

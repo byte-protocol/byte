@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><defs>
+  <linearGradient id="mbody" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#1FA8C0"/><stop offset="1" stop-color="#5BE0D0"/>
+  </linearGradient>
+  <radialGradient id="mgloss" cx="0.32" cy="0.18" r="0.75">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.55"/>
+    <stop offset="0.55" stop-color="#fff" stop-opacity="0.08"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="medge" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.85"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0.08"/>
+  </linearGradient>
+  <filter id="mshadow" x="-30%" y="-30%" width="160%" height="170%">
+    <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#0B1E2D" flood-opacity="0.35"/>
+  </filter>
+  <clipPath id="mclip"><circle cx="60" cy="60" r="50"/></clipPath>
+  <radialGradient id="ibg" cx="0.5" cy="0.35" r="0.75">
+    <stop offset="0" stop-color="#14324A"/><stop offset="1" stop-color="#0B1E2D"/>
+  </radialGradient></defs><g transform="scale(8.533333333333333)"><circle cx="60" cy="60" r="60" fill="url(#ibg)"/><g transform="translate(60,60) scale(0.82) translate(-60,-58)"><g>
+  <circle cx="60" cy="60" r="50" fill="url(#mbody)" filter="url(#mshadow)"/>
+  <g clip-path="url(#mclip)">
+    <path d="M-4 84 C 26 84, 40 62, 62 66 S 96 82, 124 62" fill="none" stroke="#fff" stroke-opacity="0.32" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M-4 40 C 24 40, 44 30, 64 38 S 98 50, 124 32" fill="none" stroke="#fff" stroke-opacity="0.42" stroke-width="3" stroke-linecap="round"/>
+    <path d="M24 70 C 42 70, 46 50, 62 52 S 84 56, 96 46" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round"/>
+    <circle cx="24" cy="70" r="7" fill="#fff"/><circle cx="96" cy="46" r="7" fill="#fff"/>
+    <circle cx="96" cy="46" r="3" fill="#1FA8C0"/>
+  </g>
+  <circle cx="60" cy="60" r="50" fill="url(#mgloss)"/>
+  <circle cx="60" cy="60" r="49.2" fill="none" stroke="url(#medge)" stroke-width="1.6"/>
+</g></g></g></svg>

@@ -1,0 +1,12 @@
+[package]
+name = "hello-api"
+version = "0.1.0"
+license = "MIT"
+edition = "2021"
+description = "BYTE example program: a dynamic page with a form, a visit counter and a small JSON API"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+byte-sdk = { path = "../byte-sdk" }
