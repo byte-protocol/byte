@@ -1,0 +1,13 @@
+[workspace]
+resolver = "2"
+members = ["byte-sdk", "hello-api", "exchange-bot"]
+
+# Programs for BYTE hosting (byte-mesh mesh/programs, docs/PROGRAMS.md): WebAssembly, ABI 1.
+# Build:  cargo build --release --target wasm32-unknown-unknown
+# Pack:   python ../../../byte-mesh/tools/program_pack.py hello-api    (-> dist/hello-api.zip)
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

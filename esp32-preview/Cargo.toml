@@ -1,0 +1,10 @@
+[package]
+name = "byte-esp32-preview"
+version = "0.1.0"
+license = "MIT"
+edition = "2021"
+publish = false
+
+[dependencies]
+embedded-graphics = "0.8"
+u8g2-fonts = { version = "0.4", features = ["embedded_graphics_textstyle"] }

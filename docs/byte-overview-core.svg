@@ -1,0 +1,164 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1080' height='1468' viewBox='0 0 1080 1468' role='img' aria-label='BYTE overview: how BYTE flows and how the network works'>
+<defs>
+<linearGradient id='gcard' x1='0' y1='0' x2='0.4' y2='1'><stop offset='0' stop-color='#fff' stop-opacity='0.96'/><stop offset='1' stop-color='#EEF1FF' stop-opacity='0.92'/></linearGradient>
+<linearGradient id='ghl' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#fff' stop-opacity='0.9'/><stop offset='1' stop-color='#fff' stop-opacity='0'/></linearGradient>
+<linearGradient id='gpill' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#fff' stop-opacity='0.45'/><stop offset='1' stop-color='#fff' stop-opacity='0'/></linearGradient>
+<linearGradient id='gblue' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#6B86FF'/><stop offset='1' stop-color='#3448C9'/></linearGradient>
+<linearGradient id='gnavy' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#3C4FA8'/><stop offset='1' stop-color='#171F4A'/></linearGradient>
+<linearGradient id='gmint' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#8DF0CC'/><stop offset='1' stop-color='#2BBF8E'/></linearGradient>
+<linearGradient id='ggold' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#FFD56E'/><stop offset='1' stop-color='#E08E12'/></linearGradient>
+<linearGradient id='gmintblue' x1='0' y1='0' x2='1' y2='0'><stop offset='0' stop-color='#4A63E8'/><stop offset='1' stop-color='#4FE3B0'/></linearGradient>
+<linearGradient id='gscreen' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#7FD9FF'/><stop offset='1' stop-color='#4A63E8'/></linearGradient>
+<linearGradient id='gbg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#F7F8FC'/><stop offset='0.5' stop-color='#EEF2FF'/><stop offset='1' stop-color='#E9FBF4'/></linearGradient>
+<radialGradient id='gorb1' cx='0.5' cy='0.5' r='0.5'><stop offset='0' stop-color='#4A63E8' stop-opacity='0.22'/><stop offset='1' stop-color='#4A63E8' stop-opacity='0'/></radialGradient>
+<radialGradient id='gorb2' cx='0.5' cy='0.5' r='0.5'><stop offset='0' stop-color='#4FE3B0' stop-opacity='0.26'/><stop offset='1' stop-color='#4FE3B0' stop-opacity='0'/></radialGradient>
+<filter id='sh' x='-20%' y='-20%' width='140%' height='150%'><feDropShadow dx='0' dy='6' stdDeviation='7' flood-color='#101633' flood-opacity='0.18'/></filter>
+<filter id='shb' x='-80%' y='-80%' width='260%' height='260%'><feDropShadow dx='0' dy='3' stdDeviation='3' flood-color='#101633' flood-opacity='0.16'/></filter>
+<filter id='shs' x='-20%' y='-20%' width='140%' height='150%'><feDropShadow dx='0' dy='3' stdDeviation='4' flood-color='#101633' flood-opacity='0.14'/></filter>
+<marker id='arw' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='4' markerHeight='4' orient='auto-start-reverse'><path d='M0 0L10 5 0 10z' fill='context-stroke'/></marker>
+<marker id='arwb' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='4' markerHeight='4' orient='auto-start-reverse'><path d='M0 0L10 5 0 10z' fill='#4A63E8'/></marker>
+<marker id='arwg' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='4' markerHeight='4' orient='auto-start-reverse'><path d='M0 0L10 5 0 10z' fill='#D98B1F'/></marker>
+<marker id='arwm' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='4' markerHeight='4' orient='auto-start-reverse'><path d='M0 0L10 5 0 10z' fill='#2BBF8E'/></marker>
+</defs>
+<rect width='1080' height='1468' rx='44' fill='url(#gbg)'/>
+<circle cx='140' cy='322.96' r='260' fill='url(#gorb1)'/><circle cx='960' cy='1145.04' r='300' fill='url(#gorb2)'/>
+<rect x='1' y='1' width='1078' height='1466' rx='43' fill='none' stroke='#DDE2F7' stroke-width='2'/>
+<text x='540.0' y='78' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='46' font-weight='800' fill='#101633' text-anchor='middle'>BYTE · how the network works</text>
+<text x='540.0' y='120' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='23' font-weight='400' fill='#4C5577' text-anchor='middle'>a node on every device · four core layers · services above · rounds signed by chip places</text>
+<g filter='url(#sh)'><rect x='40' y='160' width='1000' height='170' rx='30' fill='url(#gcard)'/></g>
+<rect x='41' y='161' width='998' height='168' rx='29' fill='none' stroke='rgba(255,255,255,0.95)' stroke-width='2'/>
+<path d='M70 162 H1010 A28 28 0 0 1 1038 190 V231.39999999999998 Q540.0 211.0 42 231.39999999999998 V190 A28 28 0 0 1 70 162 Z' fill='url(#ghl)'/>
+<text x='540.0' y='194' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='21' font-weight='700' fill='#4C5577' text-anchor='middle'>Services above the core · never needed to pay</text>
+<g transform='translate(87.33333333333333 208) scale(0.72)'><g filter='url(#sh)'><path d='M12 20a12 12 0 0 1 12-12h52a12 12 0 0 1 12 12v34a12 12 0 0 1-12 12H40L20 84V66h-8z' fill='url(#gblue)'/></g><circle cx='34' cy='37' r='5' fill='#fff'/><circle cx='50' cy='37' r='5' fill='#fff'/><circle cx='66' cy='37' r='5' fill='#fff'/></g>
+<text x='123.33333333333333' y='310' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='19' font-weight='600' fill='#101633' text-anchor='middle'>Chat &amp; calls</text>
+<g transform='translate(254.0 208) scale(0.72)'><g filter='url(#sh)'><rect x='8' y='24' width='84' height='52' rx='26' fill='url(#gmint)'/></g><text x='50' y='61' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='34' font-weight='800' fill='#0E3A2B' text-anchor='middle'>@</text></g>
+<text x='290.0' y='310' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='19' font-weight='600' fill='#101633' text-anchor='middle'>Names .byte / @name</text>
+<g transform='translate(420.66666666666663 208) scale(0.72)'><g filter='url(#sh)'><path d='M22 10h36l20 20v60H22z' fill='#fff'/></g><path d='M22 10h36l20 20v60H22z' fill='none' stroke='#C9D0F2' stroke-width='2'/><path d='M58 10v20h20' fill='none' stroke='#C9D0F2' stroke-width='2'/><path d='M32 48h36M32 60h36M32 72h24' stroke='#4A63E8' stroke-width='5' stroke-linecap='round'/></g>
+<text x='456.66666666666663' y='310' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='19' font-weight='600' fill='#101633' text-anchor='middle'>Hosting &amp; files</text>
+<g transform='translate(587.3333333333334 208) scale(0.72)'><g filter='url(#sh)'><circle cx='42' cy='42' r='28' fill='#fff'/></g><circle cx='42' cy='42' r='28' fill='none' stroke='#4A63E8' stroke-width='9'/><path d='M64 64l24 24' stroke='#26357F' stroke-width='11' stroke-linecap='round'/></g>
+<text x='623.3333333333334' y='310' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='19' font-weight='600' fill='#101633' text-anchor='middle'>ByteSearch</text>
+<g transform='translate(754.0 208) scale(0.72)'><g filter='url(#sh)'><circle cx='50' cy='50' r='40' fill='url(#gnavy)'/></g><path d='M40 32l28 18-28 18z' fill='#fff'/><circle cx='76' cy='24' r='9' fill='#FF5A6E'/></g>
+<text x='790.0' y='310' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='19' font-weight='600' fill='#101633' text-anchor='middle'>Live channels</text>
+<g transform='translate(920.6666666666666 208) scale(0.72)'><g filter='url(#sh)'><rect x='10' y='14' width='80' height='72' rx='14' fill='url(#gnavy)'/></g><path d='M34 38l-12 12 12 12M66 38l12 12-12 12M56 32l-12 36' fill='none' stroke='#4FE3B0' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/></g>
+<text x='956.6666666666666' y='310' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='19' font-weight='600' fill='#101633' text-anchor='middle'>Programs</text>
+<g filter='url(#sh)'><rect x='40' y='370' width='590' height='150' rx='34' fill='url(#gcard)'/></g>
+<rect x='41' y='371' width='588' height='148' rx='33' fill='none' stroke='rgba(255,255,255,0.95)' stroke-width='2'/>
+<path d='M74 372 H596 A32 32 0 0 1 628 404 V433.0 Q335.0 415.0 42 433.0 V404 A32 32 0 0 1 74 372 Z' fill='url(#ghl)'/>
+<rect x='46' y='376' width='12' height='138' rx='6' fill='url(#gnavy)'/>
+<g filter='url(#shb)'><circle cx='98' cy='445.0' r='28' fill='#26357F'/></g>
+<ellipse cx='98' cy='434.36' rx='17.36' ry='10.08' fill='#fff' opacity='0.28'/>
+<text x='98' y='455.8' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' font-weight='800' fill='#fff' text-anchor='middle'>4</text>
+<g transform='translate(140 405.0) scale(0.8)'><g filter='url(#sh)'><rect x='16' y='8' width='68' height='84' rx='12' fill='url(#gnavy)'/></g><rect x='16' y='8' width='14' height='84' rx='7' fill='#000' opacity='0.18'/><path d='M40 30h32M40 46h32M40 62h22' stroke='#fff' stroke-width='5' stroke-linecap='round' stroke-opacity='0.9'/><circle cx='68' cy='74' r='9' fill='url(#gmint)'/><path d='M63 74l4 4 7-8' fill='none' stroke='#0E3A2B' stroke-width='3' stroke-linecap='round'/></g>
+<text x='236' y='428' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' font-weight='800' fill='#101633' text-anchor='start'>Ledger · the BYTE</text>
+<text x='236' y='462' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='19' font-weight='400' fill='#4C5577' text-anchor='start'>signed numbered receipts are the money</text>
+<text x='236' y='490' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='19' font-weight='400' fill='#4C5577' text-anchor='start'>coverage · fraud proofs · stake · rounds</text>
+<g filter='url(#sh)'><rect x='40' y='536' width='590' height='150' rx='34' fill='url(#gcard)'/></g>
+<rect x='41' y='537' width='588' height='148' rx='33' fill='none' stroke='rgba(255,255,255,0.95)' stroke-width='2'/>
+<path d='M74 538 H596 A32 32 0 0 1 628 570 V599.0 Q335.0 581.0 42 599.0 V570 A32 32 0 0 1 74 538 Z' fill='url(#ghl)'/>
+<rect x='46' y='542' width='12' height='138' rx='6' fill='url(#gblue)'/>
+<g filter='url(#shb)'><circle cx='98' cy='611.0' r='28' fill='#26357F'/></g>
+<ellipse cx='98' cy='600.36' rx='17.36' ry='10.08' fill='#fff' opacity='0.28'/>
+<text x='98' y='621.8' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' font-weight='800' fill='#fff' text-anchor='middle'>3</text>
+<g transform='translate(140 571.0) scale(0.8)'><g filter='url(#sh)'><circle cx='50' cy='52' r='42' fill='url(#gblue)'/></g><circle cx='50' cy='52' r='29' fill='none' stroke='#fff' stroke-width='5' stroke-opacity='0.85'/><circle cx='50' cy='52' r='16' fill='none' stroke='#fff' stroke-width='5' stroke-opacity='0.85'/><circle cx='50' cy='52' r='5' fill='#fff'/><ellipse cx='38' cy='30' rx='16' ry='8' fill='#fff' opacity='0.3'/></g>
+<text x='236' y='594' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' font-weight='800' fill='#101633' text-anchor='start'>Relay + price</text>
+<text x='236' y='628' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='19' font-weight='400' fill='#4C5577' text-anchor='start'>onion over 3 relays, drawn at random</text>
+<text x='236' y='656' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='19' font-weight='400' fill='#4C5577' text-anchor='start'>one rule: bytes × wage per hop</text>
+<g filter='url(#sh)'><rect x='40' y='702' width='590' height='150' rx='34' fill='url(#gcard)'/></g>
+<rect x='41' y='703' width='588' height='148' rx='33' fill='none' stroke='rgba(255,255,255,0.95)' stroke-width='2'/>
+<path d='M74 704 H596 A32 32 0 0 1 628 736 V765.0 Q335.0 747.0 42 765.0 V736 A32 32 0 0 1 74 704 Z' fill='url(#ghl)'/>
+<rect x='46' y='708' width='12' height='138' rx='6' fill='url(#gmintblue)'/>
+<g filter='url(#shb)'><circle cx='98' cy='777.0' r='28' fill='#26357F'/></g>
+<ellipse cx='98' cy='766.36' rx='17.36' ry='10.08' fill='#fff' opacity='0.28'/>
+<text x='98' y='787.8' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' font-weight='800' fill='#fff' text-anchor='middle'>2</text>
+<g transform='translate(140 737.0) scale(0.8)'><g filter='url(#sh)'><rect x='6' y='36' width='50' height='28' rx='14' fill='none' stroke='url(#gblue)' stroke-width='11'/><rect x='44' y='36' width='50' height='28' rx='14' fill='none' stroke='url(#gmint)' stroke-width='11'/></g><path d='M20 40h22' stroke='#fff' stroke-opacity='0.5' stroke-width='3'/></g>
+<text x='236' y='760' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' font-weight='800' fill='#101633' text-anchor='start'>Link</text>
+<text x='236' y='794' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='19' font-weight='400' fill='#4C5577' text-anchor='start'>encrypted neighbour connection</text>
+<text x='236' y='822' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='19' font-weight='400' fill='#4C5577' text-anchor='start'>free control channel · ways are drivers</text>
+<g filter='url(#sh)'><rect x='40' y='868' width='590' height='150' rx='34' fill='url(#gcard)'/></g>
+<rect x='41' y='869' width='588' height='148' rx='33' fill='none' stroke='rgba(255,255,255,0.95)' stroke-width='2'/>
+<path d='M74 870 H596 A32 32 0 0 1 628 902 V931.0 Q335.0 913.0 42 931.0 V902 A32 32 0 0 1 74 870 Z' fill='url(#ghl)'/>
+<rect x='46' y='874' width='12' height='138' rx='6' fill='url(#ggold)'/>
+<g filter='url(#shb)'><circle cx='98' cy='943.0' r='28' fill='#D98B1F'/></g>
+<ellipse cx='98' cy='932.36' rx='17.36' ry='10.08' fill='#fff' opacity='0.28'/>
+<text x='98' y='953.8' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' font-weight='800' fill='#fff' text-anchor='middle'>1</text>
+<g transform='translate(140 903.0) scale(0.8)'><g filter='url(#sh)'><circle cx='32' cy='36' r='24' fill='url(#ggold)'/></g><circle cx='32' cy='36' r='9' fill='#7A4A05' opacity='0.85'/><path d='M50 50l38 38M74 74l10-10M64 64l10-10' stroke='url(#ggold)' stroke-width='12' stroke-linecap='round' fill='none'/><path d='M50 50l38 38M74 74l10-10M64 64l10-10' stroke='#D98B1F' stroke-width='12' stroke-linecap='round' fill='none'/><ellipse cx='26' cy='26' rx='9' ry='5' fill='#fff' opacity='0.45'/></g>
+<text x='236' y='926' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' font-weight='800' fill='#101633' text-anchor='start'>Keys</text>
+<text x='236' y='960' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='19' font-weight='400' fill='#4C5577' text-anchor='start'>24 words = account = identity</text>
+<text x='236' y='988' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='19' font-weight='400' fill='#4C5577' text-anchor='start'>device key = certificate · anonymous name</text>
+<text x='335.0' y='1054' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='19' font-weight='600' fill='#4C5577' text-anchor='middle'>the core: one spec, one wire format · a layer uses only layers below it</text>
+<g filter='url(#sh)'><rect x='660' y='370' width='380' height='648' rx='30' fill='url(#gcard)'/></g>
+<rect x='661' y='371' width='378' height='646' rx='29' fill='none' stroke='rgba(255,255,255,0.95)' stroke-width='2'/>
+<path d='M690 372 H1010 A28 28 0 0 1 1038 400 V642.16 Q850.0 564.4 662 642.16 V400 A28 28 0 0 1 690 372 Z' fill='url(#ghl)'/>
+<text x='850.0' y='416' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' font-weight='800' fill='#101633' text-anchor='middle'>Every 1000 seconds</text>
+<text x='850.0' y='446' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' font-weight='400' fill='#4C5577' text-anchor='middle'>one round, one block</text>
+<circle cx='850.0' cy='602' r='104' fill='none' stroke='url(#gmintblue)' stroke-width='10' stroke-dasharray='140 23' stroke-linecap='round' opacity='0.9'/>
+<g transform='translate(810.0 562) scale(0.8)'><g filter='url(#sh)'><circle cx='50' cy='50' r='44' fill='#fff'/></g><circle cx='50' cy='50' r='44' fill='none' stroke='#C9D0F2' stroke-width='2'/><circle cx='50' cy='50' r='36' fill='none' stroke='url(#gmintblue)' stroke-width='6' stroke-dasharray='38 188' transform='rotate(-90 50 50)' stroke-linecap='round'/><path d='M50 50V26M50 50l17 10' stroke='#26357F' stroke-width='6' stroke-linecap='round'/><circle cx='50' cy='50' r='5' fill='#26357F'/></g>
+<g filter='url(#sh)'><circle cx='850.0' cy='498' r='32' fill='#fff'/></g>
+<g transform='translate(828.0 476) scale(0.44)'><circle cx='32' cy='32' r='8' fill='#26357F'/><g filter='url(#sh)'><rect x='12' y='12' width='76' height='76' rx='18' fill='#fff'/></g><rect x='12' y='12' width='76' height='76' rx='18' fill='none' stroke='#C9D0F2' stroke-width='2'/><circle cx='68' cy='32' r='8' fill='#26357F'/><g filter='url(#sh)'><rect x='12' y='12' width='76' height='76' rx='18' fill='#fff'/></g><rect x='12' y='12' width='76' height='76' rx='18' fill='none' stroke='#C9D0F2' stroke-width='2'/><circle cx='50' cy='50' r='8' fill='#26357F'/><g filter='url(#sh)'><rect x='12' y='12' width='76' height='76' rx='18' fill='#fff'/></g><rect x='12' y='12' width='76' height='76' rx='18' fill='none' stroke='#C9D0F2' stroke-width='2'/><circle cx='32' cy='68' r='8' fill='#26357F'/><g filter='url(#sh)'><rect x='12' y='12' width='76' height='76' rx='18' fill='#fff'/></g><rect x='12' y='12' width='76' height='76' rx='18' fill='none' stroke='#C9D0F2' stroke-width='2'/><circle cx='68' cy='68' r='8' fill='#26357F'/></g>
+<g filter='url(#shb)'><circle cx='874.0' cy='474' r='14' fill='#26357F'/></g>
+<ellipse cx='874.0' cy='468.68' rx='8.68' ry='5.04' fill='#fff' opacity='0.28'/>
+<text x='874.0' y='479.76' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' font-weight='800' fill='#fff' text-anchor='middle'>1</text>
+<g filter='url(#sh)'><circle cx='954.0' cy='602' r='32' fill='#fff'/></g>
+<g transform='translate(932.0 580) scale(0.44)'><g filter='url(#sh)'><circle cx='50' cy='52' r='42' fill='url(#gblue)'/></g><circle cx='50' cy='52' r='29' fill='none' stroke='#fff' stroke-width='5' stroke-opacity='0.85'/><circle cx='50' cy='52' r='16' fill='none' stroke='#fff' stroke-width='5' stroke-opacity='0.85'/><circle cx='50' cy='52' r='5' fill='#fff'/><ellipse cx='38' cy='30' rx='16' ry='8' fill='#fff' opacity='0.3'/></g>
+<g filter='url(#shb)'><circle cx='978.0' cy='578' r='14' fill='#26357F'/></g>
+<ellipse cx='978.0' cy='572.68' rx='8.68' ry='5.04' fill='#fff' opacity='0.28'/>
+<text x='978.0' y='583.76' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' font-weight='800' fill='#fff' text-anchor='middle'>2</text>
+<g filter='url(#sh)'><circle cx='850.0' cy='706' r='32' fill='#fff'/></g>
+<g transform='translate(828.0 684) scale(0.44)'><g filter='url(#sh)'><rect x='18' y='8' width='64' height='84' rx='10' fill='#fff'/></g><rect x='18' y='8' width='64' height='84' rx='10' fill='none' stroke='#C9D0F2' stroke-width='2'/><path d='M30 28h40M30 42h40M30 56h24' stroke='#9AA3C7' stroke-width='5' stroke-linecap='round'/><circle cx='64' cy='72' r='15' fill='url(#gmint)'/><path d='M56 72l6 6 11-12' fill='none' stroke='#0E3A2B' stroke-width='4' stroke-linecap='round'/></g>
+<g filter='url(#shb)'><circle cx='874.0' cy='682' r='14' fill='#26357F'/></g>
+<ellipse cx='874.0' cy='676.68' rx='8.68' ry='5.04' fill='#fff' opacity='0.28'/>
+<text x='874.0' y='687.76' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' font-weight='800' fill='#fff' text-anchor='middle'>3</text>
+<g filter='url(#sh)'><circle cx='746.0' cy='602' r='32' fill='#fff'/></g>
+<g transform='translate(724.0 580) scale(0.44)'><path d='M24 94V10' stroke='#26357F' stroke-width='8' stroke-linecap='round'/><g filter='url(#sh)'><path d='M28 14h50l-12 20 12 20H28z' fill='url(#ggold)'/></g><path d='M34 20h36' stroke='#fff' stroke-opacity='0.5' stroke-width='3'/></g>
+<g filter='url(#shb)'><circle cx='770.0' cy='578' r='14' fill='#26357F'/></g>
+<ellipse cx='770.0' cy='572.68' rx='8.68' ry='5.04' fill='#fff' opacity='0.28'/>
+<text x='770.0' y='583.76' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' font-weight='800' fill='#fff' text-anchor='middle'>4</text>
+<g filter='url(#shb)'><circle cx='704' cy='783' r='14' fill='#26357F'/></g>
+<ellipse cx='704' cy='777.68' rx='8.68' ry='5.04' fill='#fff' opacity='0.28'/>
+<text x='704' y='788.76' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' font-weight='800' fill='#fff' text-anchor='middle'>1</text>
+<text x='730' y='790' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='19' font-weight='600' fill='#101633' text-anchor='start'>chip places commit + reveal</text>
+<g filter='url(#shb)'><circle cx='704' cy='819' r='14' fill='#26357F'/></g>
+<ellipse cx='704' cy='813.68' rx='8.68' ry='5.04' fill='#fff' opacity='0.28'/>
+<text x='704' y='824.76' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' font-weight='800' fill='#fff' text-anchor='middle'>2</text>
+<text x='730' y='826' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='19' font-weight='600' fill='#101633' text-anchor='start'>the seed draws the lots</text>
+<g filter='url(#shb)'><circle cx='704' cy='855' r='14' fill='#26357F'/></g>
+<ellipse cx='704' cy='849.68' rx='8.68' ry='5.04' fill='#fff' opacity='0.28'/>
+<text x='704' y='860.76' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' font-weight='800' fill='#fff' text-anchor='middle'>3</text>
+<text x='730' y='862' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='19' font-weight='600' fill='#101633' text-anchor='start'>certified by ⅔ of the chip places</text>
+<g filter='url(#shb)'><circle cx='704' cy='891' r='14' fill='#26357F'/></g>
+<ellipse cx='704' cy='885.68' rx='8.68' ry='5.04' fill='#fff' opacity='0.28'/>
+<text x='704' y='896.76' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' font-weight='800' fill='#fff' text-anchor='middle'>4</text>
+<text x='730' y='898' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='19' font-weight='600' fill='#101633' text-anchor='start'>checkpoint · new devices start here</text>
+<text x='850.0' y='964' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' font-weight='400' fill='#4C5577' text-anchor='middle'>nothing is minted without the certificate</text>
+<text x='850.0' y='990' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' font-weight='400' fill='#4C5577' text-anchor='middle'>every device derives the same receipts</text>
+<g filter='url(#sh)'><rect x='40' y='1088' width='1000' height='330' rx='30' fill='url(#gcard)'/></g>
+<rect x='41' y='1089' width='998' height='328' rx='29' fill='none' stroke='rgba(255,255,255,0.95)' stroke-width='2'/>
+<path d='M70 1090 H1010 A28 28 0 0 1 1038 1118 V1226.6 Q540.0 1187.0 42 1226.6 V1118 A28 28 0 0 1 70 1090 Z' fill='url(#ghl)'/>
+<text x='70' y='1134' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' font-weight='800' fill='#101633' text-anchor='start'>A node on every device</text>
+<text x='70' y='1166' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='19' font-weight='400' fill='#4C5577' text-anchor='start'>devices find each other over whatever way is there; a hotspot device is a relay too</text>
+<g transform='translate(106 1198) scale(0.88)'><g filter='url(#sh)'><rect x='26' y='4' width='48' height='92' rx='12' fill='url(#gnavy)'/></g><rect x='31' y='14' width='38' height='68' rx='6' fill='url(#gscreen)'/><rect x='42' y='7' width='16' height='4' rx='2' fill='#fff' opacity='0.5'/></g>
+<g transform='translate(296 1198) scale(0.88)'><g filter='url(#sh)'><rect x='14' y='14' width='72' height='50' rx='8' fill='url(#gnavy)'/></g><rect x='20' y='20' width='60' height='38' rx='4' fill='url(#gscreen)'/><path d='M4 72h92a6 6 0 0 1-6 10H10a6 6 0 0 1-6-10z' fill='#9AA3C7'/></g>
+<g transform='translate(486 1198) scale(0.88)'><g filter='url(#sh)'><rect x='8' y='10' width='84' height='56' rx='8' fill='url(#gnavy)'/></g><rect x='14' y='16' width='72' height='44' rx='4' fill='url(#gscreen)'/><rect x='44' y='66' width='12' height='14' fill='#9AA3C7'/><rect x='28' y='80' width='44' height='8' rx='4' fill='#9AA3C7'/></g>
+<g transform='translate(676 1198) scale(0.88)'><g filter='url(#sh)'><rect x='26' y='4' width='48' height='92' rx='12' fill='url(#gnavy)'/></g><rect x='31' y='14' width='38' height='68' rx='6' fill='url(#gscreen)'/><rect x='42' y='7' width='16' height='4' rx='2' fill='#fff' opacity='0.5'/></g>
+<path d='M175 1242 H315' stroke='#DDE2F7' stroke-width='6' stroke-linecap='round'/>
+<circle cx='245' cy='1242' r='34' fill='#fff' filter='url(#shs)'/>
+<g transform='translate(223 1220) scale(0.44)'><path d='M14 42a52 52 0 0 1 72 0' fill='none' stroke='#4A63E8' stroke-width='8' stroke-linecap='round'/><path d='M27 58a34 34 0 0 1 46 0' fill='none' stroke='#4A63E8' stroke-width='8' stroke-linecap='round'/><path d='M40 73a16 16 0 0 1 20 0' fill='none' stroke='#4A63E8' stroke-width='8' stroke-linecap='round'/><circle cx='50' cy='86' r='7' fill='#4A63E8'/></g>
+<text x='245' y='1308' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' font-weight='600' fill='#101633' text-anchor='middle'>Wi-Fi</text>
+<path d='M365 1242 H505' stroke='#DDE2F7' stroke-width='6' stroke-linecap='round'/>
+<circle cx='435' cy='1242' r='34' fill='#fff' filter='url(#shs)'/>
+<g transform='translate(413 1220) scale(0.44)'><path d='M20 30a40 40 0 0 1 60 0' fill='none' stroke='#4FE3B0' stroke-width='8' stroke-linecap='round'/><path d='M32 44a22 22 0 0 1 36 0' fill='none' stroke='#4FE3B0' stroke-width='8' stroke-linecap='round'/><circle cx='50' cy='58' r='9' fill='#26357F'/><path d='M50 66v28' stroke='#26357F' stroke-width='8' stroke-linecap='round'/></g>
+<text x='435' y='1308' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' font-weight='600' fill='#101633' text-anchor='middle'>hotspot</text>
+<path d='M555 1242 H695' stroke='#DDE2F7' stroke-width='6' stroke-linecap='round'/>
+<circle cx='625' cy='1242' r='34' fill='#fff' filter='url(#shs)'/>
+<g transform='translate(603 1220) scale(0.44)'><path d='M30 30l40 36-20 18V16l20 18-40 36' fill='none' stroke='#4A63E8' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/></g>
+<text x='625' y='1308' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' font-weight='600' fill='#101633' text-anchor='middle'>Bluetooth</text>
+<path d='M764 1242 H840' stroke='#DDE2F7' stroke-width='6' stroke-linecap='round'/>
+<circle cx='840' cy='1242' r='34' fill='#fff' filter='url(#shs)'/>
+<g transform='translate(818 1220) scale(0.44)'><path d='M50 94V40' stroke='#26357F' stroke-width='8' stroke-linecap='round'/><path d='M30 94h40' stroke='#26357F' stroke-width='8' stroke-linecap='round'/><circle cx='50' cy='34' r='9' fill='#4FE3B0'/><path d='M26 22a34 34 0 0 1 48 0M18 10a46 46 0 0 1 64 0' fill='none' stroke='#4A63E8' stroke-width='7' stroke-linecap='round'/></g>
+<text x='840' y='1308' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' font-weight='600' fill='#101633' text-anchor='middle'>internet · dial-in point</text>
+<path d='M880 1242 H940' fill='none' stroke='#4A63E8' stroke-width='6' stroke-linecap='round' stroke-linejoin='round' marker-end='url(#arwb)'/>
+<g transform='translate(944 1198) scale(0.88)'><g filter='url(#sh)'><circle cx='50' cy='50' r='40' fill='url(#gblue)'/></g><ellipse cx='50' cy='50' rx='18' ry='40' fill='none' stroke='#fff' stroke-width='3' stroke-opacity='0.8'/><path d='M10 50h80M16 30h68M16 70h68' stroke='#fff' stroke-width='3' stroke-opacity='0.8'/><ellipse cx='38' cy='26' rx='14' ry='7' fill='#fff' opacity='0.3'/></g>
+<text x='988' y='1308' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' font-weight='700' fill='#101633' text-anchor='middle'>Gateway</text>
+<text x='988' y='1330' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' font-weight='400' fill='#4C5577' text-anchor='middle'>exit to the internet</text>
+<text x='70' y='1378' font-family="'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' font-weight='400' fill='#4C5577' text-anchor='start'>more ways: sound · cable · USB stick · phone call · SMS · ESP32   ·   relays and gateways are the same price rule</text>
+</svg>

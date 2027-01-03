@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="136" viewBox="0 0 132 136"><defs>
+  <linearGradient id="mkoerper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4A63E8"/><stop offset="1" stop-color="#4FE3B0"/></linearGradient>
+  <radialGradient id="mglanz" cx="0.32" cy="0.18" r="0.75"><stop offset="0" stop-color="#fff" stop-opacity="0.55"/><stop offset="0.55" stop-color="#fff" stop-opacity="0.08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="mrand" x1="0" y1="0" x2="0.6" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.85"/><stop offset="1" stop-color="#fff" stop-opacity="0.08"/></linearGradient>
+  <filter id="mschatten" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#101633" flood-opacity="0.35"/></filter>
+  <clipPath id="mclip"><circle cx="60" cy="60" r="50"/></clipPath></defs><g transform="translate(6,6)"><g>
+  <circle cx="60" cy="60" r="50" fill="url(#mkoerper)" filter="url(#mschatten)"/>
+  <g clip-path="url(#mclip)">
+    <path d="M60 28 L92 60 L60 92 L28 60 Z" fill="none" stroke="#fff" stroke-opacity="0.55" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M60 28 L60 92 M28 60 L92 60" fill="none" stroke="#fff" stroke-opacity="0.85" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="1 7"/>
+    <circle cx="60" cy="60" r="9" fill="#4FE3B0" stroke="#fff" stroke-width="3"/>
+    <circle cx="60" cy="28" r="7" fill="#fff"/><circle cx="60" cy="28" r="2.8" fill="#5B7CFA"/><circle cx="92" cy="60" r="7" fill="#fff"/><circle cx="92" cy="60" r="2.8" fill="#4FE3B0"/><circle cx="60" cy="92" r="7" fill="#fff"/><circle cx="60" cy="92" r="2.8" fill="#5B7CFA"/><circle cx="28" cy="60" r="7" fill="#fff"/><circle cx="28" cy="60" r="2.8" fill="#4FE3B0"/>
+  </g>
+  <circle cx="60" cy="60" r="50" fill="url(#mglanz)"/>
+  <circle cx="60" cy="60" r="49.2" fill="none" stroke="url(#mrand)" stroke-width="1.6"/>
+</g></g></svg>
