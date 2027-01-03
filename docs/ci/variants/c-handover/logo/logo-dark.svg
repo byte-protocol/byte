@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="331" height="136" viewBox="0 0 331 136"><defs>
+  <linearGradient id="mbody" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#1F8A7E"/><stop offset="1" stop-color="#7FDCCB"/>
+  </linearGradient>
+  <radialGradient id="mgloss" cx="0.32" cy="0.18" r="0.75">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.55"/>
+    <stop offset="0.55" stop-color="#fff" stop-opacity="0.08"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="medge" x1="0" y1="0" x2="0.6" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.85"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0.08"/>
+  </linearGradient>
+  <filter id="mshadow" x="-30%" y="-30%" width="160%" height="170%">
+    <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#18302E" flood-opacity="0.35"/>
+  </filter>
+  <clipPath id="mclip"><circle cx="60" cy="60" r="50"/></clipPath></defs><g transform="translate(0,6)"><g>
+  <circle cx="60" cy="60" r="50" fill="url(#mbody)" filter="url(#mshadow)"/>
+  <g clip-path="url(#mclip)">
+    <path d="M-4 92 C 18 92, 28 60, 46 60" fill="none" stroke="#fff" stroke-opacity="0.35" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M27 80 C 38 80, 38 60, 48 60" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M72 60 C 82 60, 82 40, 93 40" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round"/>
+    <rect x="45" y="45" width="30" height="30" rx="10" fill="#fff"/>
+    <circle cx="60" cy="60" r="5.5" fill="#F2A65A"/>
+    <circle cx="27" cy="80" r="7" fill="#fff"/><circle cx="93" cy="40" r="7" fill="#fff"/>
+  </g>
+  <circle cx="60" cy="60" r="50" fill="url(#mgloss)"/>
+  <circle cx="60" cy="60" r="49.2" fill="none" stroke="url(#medge)" stroke-width="1.6"/>
+</g></g><path d="M159.376 91.67999999999999V84.384H171.056Q174.256 84.384 175.93599999999998 82.64Q177.61599999999999 80.896 177.61599999999999 77.824Q177.61599999999999 74.72 175.952 73.024Q174.288 71.328 171.056 71.328H159.376V65.75999999999999H170.416Q175.12 65.75999999999999 178.784 66.89599999999999Q182.448 68.032 184.54399999999998 70.63999999999999Q186.64 73.24799999999999 186.64 77.664V78.56Q186.64 82.72 184.81599999999997 85.648Q182.992 88.576 179.37599999999998 90.12799999999999Q175.76 91.67999999999999 170.416 91.67999999999999ZM151.76 91.67999999999999V44.32H160.656V91.67999999999999ZM159.376 69.856V64.288H169.328Q172.624 64.288 174.16 62.559999999999995Q175.696 60.831999999999994 175.696 57.984Q175.696 55.071999999999996 174.16 53.343999999999994Q172.624 51.616 169.328 51.616H159.376V44.32H168.528Q176.464 44.32 180.59199999999998 47.647999999999996Q184.72 50.976 184.72 57.184V58.112Q184.72 62.464 182.624 65.056Q180.528 67.648 176.88 68.752Q173.232 69.856 168.528 69.856Z M207.92 73.50399999999999 193.87199999999999 44.64H203.216L213.936 67.264L211.888 66.624H217.968L215.792 67.264L225.61599999999999 44.64H234.448L221.424 73.50399999999999ZM210.224 91.36V72.096H219.12V91.36Z M253.32800000000003 91.36V51.36H262.41600000000005V91.36ZM239.82400000000004 52.64V44.64H275.92V52.64Z M286.352 91.36V44.64H295.248V91.36ZM293.96799999999996 91.36V83.68H315.152V91.36ZM293.96799999999996 71.456V63.775999999999996H313.488V71.456ZM293.96799999999996 52.32V44.64H314.64V52.32Z" fill="#FFFFFF"/></svg>

@@ -1,0 +1,12 @@
+[package]
+name = "exchange-bot"
+version = "0.1.0"
+license = "MIT"
+edition = "2021"
+description = "BYTE example program: watches an ERC-20 token (USDT / test token) for payments to a merchant and pays BYTE"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+byte-sdk = { path = "../byte-sdk" }
